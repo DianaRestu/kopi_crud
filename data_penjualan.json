@@ -1,0 +1,52 @@
+[
+    {
+        "nama": "matcha",
+        "jumlah": 5,
+        "harga": 10.0
+    },
+    {
+        "nama": "latte",
+        "jumlah": 10,
+        "harga": 12.0
+    },
+    {
+        "nama": "choco",
+        "jumlah": 3,
+        "harga": 10.0
+    },
+    {
+        "nama": "signature",
+        "jumlah": 4,
+        "harga": 15.0
+    },
+    {
+        "nama": "latte",
+        "jumlah": 6,
+        "harga": 10000.0,
+        "tanggal": "2025-09-01"
+    },
+    {
+        "nama": "matcha",
+        "jumlah": 10,
+        "harga": 12000.0,
+        "tanggal": "2025-09-01"
+    },
+    {
+        "nama": "latte",
+        "jumlah": 10,
+        "harga": 10000.0,
+        "tanggal": "2025-01-01"
+    },
+    {
+        "nama": "matcha",
+        "jumlah": 7,
+        "harga": 12000.0,
+        "tanggal": "2025-01-02"
+    },
+    {
+        "nama": "americano",
+        "jumlah": 8,
+        "harga": 9000.0,
+        "tanggal": "2025-01-01"
+    }
+]
